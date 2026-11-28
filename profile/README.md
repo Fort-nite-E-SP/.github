@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/DISTANCE-7C4DFF?style=for-the-badge">
   <img src="https://img.shields.io/badge/FILTERS-FF00D4?style=for-the-badge">
 </p>
+<img width="1280" height="677" alt="image" src="https://github.com/user-attachments/assets/055ae666-3357-45e6-b6b3-d62cc46aa679" />
 
 <h2 align="center">✦ SEE THE FIELD // PICK THE FIGHT ✦</h2>
 
